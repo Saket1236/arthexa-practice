@@ -1,0 +1,76 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\HP> cd "E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands"
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands> mkdir hunt
+
+
+    Directory: E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        19-12-2026  07:43 PM                hunt
+
+
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands> cd hunt
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt> mkdir clues
+
+
+    Directory: E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        19-12-2026  07:43 PM                clues
+
+
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt> cd clues
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt\clues> New-Item one.txt
+
+
+    Directory: E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt\clues
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        19-12-2026  07:44 PM              0 one.txt
+
+
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt\clues> New-Item two.txt
+
+
+    Directory: E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt\clues
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        19-12-2026  07:44 PM              0 two.txt
+
+
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt\clues> New-Item three.txt
+
+
+    Directory: E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt\clues
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        19-12-2026  07:44 PM              0 three.txt
+
+
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt\clues> cp one.txt ..
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt\clues> cd ..
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt> ls
+
+
+    Directory: E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        19-12-2026  07:44 PM                clues
+-a----        19-12-2026  07:44 PM              0 one.txt
+
+
+PS E:\Arthexa\arthexa-practice\Day 1\Shell_Commands_Practice\Practice of commands\hunt> mv one.txt start.txt
