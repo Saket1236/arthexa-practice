@@ -1,3 +1,19 @@
+1) pwd - Shows where you are
+2) ls - Shows all files and folders present in the current folder
+3) cd day1 - Opens the day1 folder 
+4) cd .. - Used as a back button to move to previous folder
+5) mkdir XYZ - Used for creating new folder
+6) New-Item a.txt - Used for creating new files in the folder
+7) cp a.txt b.txt - Used for copying the files or creating duplicates 
+8) mv b.txt c.txt - Used to rename or move the content from one file to another
+9) cat a.txt - It is used to show the content of the file
+10) rm c.txt - It is used to delete the files
+11) clear - Used to clear the terminal
+
+
+#### Following is the execution of the shellcommands ####
+
+
 Windows PowerShell 5.1
 Copyright (C) Microsoft Corporation. All rights reserved.
 
