@@ -1,0 +1,53 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\WINDOWS\system32> cd "E:/Arthexa/arthexa-practice"
+PS E:\Arthexa\arthexa-practice> pwd
+
+Path
+----
+E:\Arthexa\arthexa-practice
+
+
+PS E:\Arthexa\arthexa-practice> ls
+
+
+    Directory: E:\Arthexa\arthexa-practice
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        18-12-2026  08:45 PM                Day 1
+
+
+PS E:\Arthexa\arthexa-practice> cd "Day 1"
+PS E:\Arthexa\arthexa-practice\Day 1> cd ..
+PS E:\Arthexa\arthexa-practice> mkdir notes
+
+
+    Directory: E:\Arthexa\arthexa-practice
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        19-12-2026  07:03 PM                notes
+
+
+PS E:\Arthexa\arthexa-practice> cd notes
+PS E:\Arthexa\arthexa-practice\notes> New-Item A.txt
+
+
+    Directory: E:\Arthexa\arthexa-practice\notes
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        19-12-2026  07:05 PM              0 A.txt
+
+
+PS E:\Arthexa\arthexa-practice\notes> cp A.txt B.txt
+PS E:\Arthexa\arthexa-practice\notes> mv B.txt C.txt
+PS E:\Arthexa\arthexa-practice\notes> cat A.txt
+Hello Everyone!!!
+PS E:\Arthexa\arthexa-practice\notes> rm C.txt
+PS E:\Arthexa\arthexa-practice\notes> clear 
