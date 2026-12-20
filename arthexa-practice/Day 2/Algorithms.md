@@ -113,11 +113,11 @@ STOP
 
  Number  Largest  Second Largest 
 ---------------------------------
- Start   -∞       -∞             
- 7       7        -∞             
- 3       7        3              
- 9       9        7              
- 5       9        7              
+ Start     -∞       -∞             
+ 7          7       -∞             
+ 3          7        3              
+ 9          9        7              
+ 5          9        7              
 
 ### Output ###
 
