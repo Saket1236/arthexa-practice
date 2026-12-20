@@ -1,6 +1,6 @@
-#### Computational Thinking – Making a Cup of Chai ####
+# Computational Thinking – Making a Cup of Chai
 
-## 1 Decomposition ###
+## 1 Decomposition
 
 Decomposition means dividing a big task into smaller and simpler tasks
 
@@ -15,7 +15,7 @@ Making a cup of chai can be divided into the following tasks:
 - Filtering the chai
 - Serving the chai
 
-## 2 Pattern Recognition ##
+## 2 Pattern Recognition
 
 Pattern recognition means identifying repeated activities or similar tasks
 
@@ -25,7 +25,7 @@ Pattern recognition means identifying repeated activities or similar tasks
 - Filtering is also used while preparing other beverages
 - The same steps are followed every time we make chai
 
-## 3 Abstraction ##
+## 3 Abstraction 
 
 Abstraction means focusing on important details and ignoring unnecessary details
 
@@ -46,18 +46,18 @@ Unnecessary details:
 
 These details are ignored because they are not required to make a cup of chai
 
-## 4 Algorithm ##
+## 4 Algorithm
 
 An algorithm is a step-by-step procedure to complete a task
 
-### Input ##
+### Input 
 
 - Half a cup of water
 - Half a cup of milk
 - One teaspoon of tea powder
 - One teaspoon of sugar
 
-### Steps ##
+### Steps
 
 1 Start
 2 Take a clean saucepan
@@ -78,6 +78,6 @@ An algorithm is a step-by-step procedure to complete a task
 17 Serve the chai
 18 Stop
 
-### Output ##
+### Output
 
-One cup of freshly prepared chai.
+One cup of freshly prepared chai

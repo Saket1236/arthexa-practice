@@ -1,18 +1,17 @@
-Logical and Algorithmic Thinking
+# Logical and Algorithmic Thinking
 
-#### 1 ATM Withdrawal Algorithm ####
+## 1 ATM Withdrawal Algorithm
 
-### Problem Statement ###
+### Problem Statement
 
 Withdraw money from an ATM after verifying the PIN, checking the account balance and ensuring that the withdrawal amount is a multiple of 100
 
-### Input ###
-
+### Input
 - ATM PIN
 - Account balance
 - Withdrawal amount
 
-### Pseudocode ###
+### Pseudocode
 
 START
 
@@ -73,22 +72,22 @@ Output: Invalid PIN
 
 Output: Insufficient balance
 
-### Programming Concepts Used ###
+### Programming Concepts Used
 
 - Sequence: Entering PIN, entering amount and withdrawing money
 - Selection: Checking PIN, withdrawal amount and balance
 - Iteration: Not used because only one transaction is performed
 
 
-#### 2 Finding the Second Largest Number ####
+## 2 Finding the Second Largest Number
 
-### Problem Statement ###
+### Problem Statement
 Find the second largest distinct number from a given list without sorting the list
 
-### Input ##
+### Input
 [7, 3, 9, 5]
 
-### Pseudocode ###
+### Pseudocode
 
 START
 
@@ -119,11 +118,11 @@ STOP
  9          9        7              
  5          9        7              
 
-### Output ###
+### Output
 
 Second Largest Number = 7
 
-### Programming Concepts used ###
+### Programming Concepts used
 
 - Sequence: Initializing variables and displaying the result
 - Selection: Comparing numbers using IF and ELSE IF
