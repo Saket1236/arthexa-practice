@@ -1,0 +1,6 @@
+PS E:\Arthexa> py -u "e:\Arthexa\arthexa-practice\Day 3\Task1\api_demo.py"
+Status Code: 200
+Login Name: octocat
+Public Repositories: 8
+Account Created: 2011-01-25T18:44:36Z
+PS E:\Arthexa> 
