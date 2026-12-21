@@ -1,6 +1,15 @@
 PS E:\Arthexa> py -u "e:\Arthexa\arthexa-practice\Day 3\Task1\api_demo.py"
+GitHub API
 Status Code: 200
 Login Name: octocat
 Public Repositories: 8
 Account Created: 2011-01-25T18:44:36Z
+
+Invalid GitHub User
+HTTP Error: 404
+Reason: Not Found
+
+Random Dog API
+Status Code: 200
+Dog Image URL: https://images.dog.ceo/breeds/shiba/shiba-16.jpg
 PS E:\Arthexa> 
