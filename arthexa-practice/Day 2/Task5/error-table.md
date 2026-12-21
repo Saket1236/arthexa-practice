@@ -94,3 +94,11 @@ Enter tip percentage: 5
 Enter number of people: 1.2
 Error: Enter a valid whole number.
 PS E:\Arthexa> 
+
+
+## Keyword	and Purpose
+try- Contains code that might generate an error
+except-	Handles the generated error
+else-	Executes if no exception occurs
+finally-	Executes whether an exception occurs or not
+raise-	Manually generates an exception
