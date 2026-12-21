@@ -1,51 +1,43 @@
 # Arthexa Foundation Practice
 
-I’m [Saket Kulthe](./about-me.md), a B.E. Information Technology student. This repository documents my Arthexa internship exercises, from checking my Python environment and working in PowerShell to writing and testing algorithms by hand.
+I’m [Saket Kulthe](./about-me.md). This repository tracks my Arthexa training, from setting up Python and working in PowerShell to writing, testing and debugging small programs.
+
+[Foundation guide](./Arthexa%20Foundation%20Guide.pdf) · [Exercise folders](./arthexa-practice/) · [Commit history](https://github.com/Saket1236/arthexa-practice/commits/main/)
 
 ## Where to start
 
-Open the [Arthexa Foundation Guide](./Arthexa%20Foundation%20Guide.pdf) for the assignments. My submissions are in the [arthexa-practice folder](./arthexa-practice/). For a quick review of my problem-solving approach, start with the [algorithm dry runs](./arthexa-practice/Day%202/Algorithms.md).
+For a quick review, compare the [original bill splitter](./arthexa-practice/Day%202/Task3/bill_splitter.py) with the [validated version](./arthexa-practice/Day%202/Task5/bill_splitter.py). Both calculate the same share for valid inputs. Entering zero people shows the difference. The first version tries to divide by zero. The second explains the error and exits before dividing.
 
-| Assignment | What to review |
+For a performance comparison, open [Task 6](./arthexa-practice/Day%202/Task6/). For a record of how I diagnosed and fixed three bugs, read the [Task 8 debug log](./arthexa-practice/Day%202/Task8/debug-log.md).
+
+## Day 1 · Development setup and PowerShell
+
+| Files | What to review |
 | --- | --- |
-| [Day 1](./arthexa-practice/Day%201/) | Check the installed tools, run a Python script and compare the PowerShell commands with the files they created. |
-| [Day 2](./arthexa-practice/Day%202/) | Follow the steps for making chai, then review two problems that use conditions and loops. |
+| [Setup checks](./arthexa-practice/Day%201/setup-check.txt) and [hello.py](./arthexa-practice/Day%201/hello.py) | Check the development environment, print the Python version and run a simple calculation. |
+| [Commands.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Commands.txt) and [Commands_Prac.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Commands_Prac.txt) | Review the shell commands and practice examples. |
+| [Execution transcript](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/Steps_Sell_Execution.txt) and [hunt folder](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/) | Follow the commands used to create folders, copy files and list the results. The empty text files are part of the exercise. |
 
-## Day 1 • Development setup and PowerShell
+Additional practice notes are in [notes/A.txt](./arthexa-practice/notes/A.txt).
 
-| File | What it shows |
-| --- | --- |
-| [setup-check.txt](./arthexa-practice/Day%201/setup-check.txt) | Version checks for Python, Git and VS Code on my Windows machine. |
-| [hello.py](./arthexa-practice/Day%201/hello.py) | A Python script that prints a greeting, a branch message, the interpreter version and the result of adding 10 and 20. |
-| [notes/A.txt](./arthexa-practice/notes/A.txt) | A sample greeting saved during command practice. The [notes folder](./arthexa-practice/notes/) sits alongside the day folders. |
+## Day 2 · Computational thinking and Python
 
-### Shell exercise
-
-In [Shell_Commands_Practice](./arthexa-practice/Day%201/Shell_Commands_Practice/), read [Commands_Prac.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Commands_Prac.txt) for explanations of commands such as `pwd`, `ls`, `cd` and `mkdir`. [Commands.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Commands.txt) shows the PowerShell session and its output.
-
-The [Practice of commands](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/) folder contains a file-management exercise. Follow [Steps_Sell_Execution.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/Steps_Sell_Execution.txt) to see how I built the folder structure. The paths in the transcript refer to my local Windows setup.
-
-- [hunt/](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/) contains [start.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/start.txt) and the [clues folder](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/clues/).
-- [one.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/clues/one.txt), [two.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/clues/two.txt) and [three.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/clues/three.txt) are practice files. These files and `start.txt` are empty. The exercise demonstrates file creation and copying, so the transcript is the best place to review the work.
-
-## Day 2 • Computational thinking and algorithms
-
-**Task 1 — [Making a cup of chai](./arthexa-practice/Day%202/ct-note.md)**
-
-I break the process into smaller tasks, identify repeated steps and decide which details matter. I then turn the ingredients and instructions into an 18-step algorithm that produces one cup of chai.
-
-**Task 2 — [Pseudocode and dry runs](./arthexa-practice/Day%202/Algorithms.md)**
-
-| Problem | Approach | Example result |
+| Task | What I practiced | Files |
 | --- | --- | --- |
-| ATM withdrawal | Check the PIN, withdrawal amount and available balance before approving a transaction. | A withdrawal of 2,000 against a balance of 1,000 returns “Insufficient balance”. |
-| Second-largest distinct number | Track the two largest distinct values in one pass without sorting. | For `[7, 3, 9, 5]`, the answer is `7`. |
+| 1. Decomposition | Broke making a cup of chai into an 18-step algorithm. | [Chai exercise](./arthexa-practice/Day%202/ct-note.md) |
+| 2. Pseudocode | Traced an ATM withdrawal and found the second-largest distinct number in one pass. | [Algorithms and dry runs](./arthexa-practice/Day%202/Algorithms.md) |
+| 3. Functions | Separated tip calculation from the calculation of each person’s share. | [Problem definition](./arthexa-practice/Day%202/Task3/problem-definition.md) · [bill_splitter.py](./arthexa-practice/Day%202/Task3/bill_splitter.py) |
+| 4. Abstraction | Selected the details needed for a route diagram, a train ticket summary and a cricket run rate. | [Route diagram](./arthexa-practice/Day%202/Task4/Daily%20travel%20route.png) · [models.py](./arthexa-practice/Day%202/Task4/models.py) |
+| 5. Input validation | Checked for a positive finite bill, a tip from 0 to 100% and a whole number of people greater than zero. | [bill_splitter.py](./arthexa-practice/Day%202/Task5/bill_splitter.py) · [Error cases](./arthexa-practice/Day%202/Task5/error-table.md) |
+| 6. Algorithm efficiency | Compared nested loops with a set for detecting duplicates. Timed both methods on 5,000, 10,000 and 20,000 distinct integers. | [duplicates.py](./arthexa-practice/Day%202/Task6/duplicates.py) · [Evaluation notes](./arthexa-practice/Day%202/Task6/evaluation-notes.md) |
+| 7. Dictionaries | Generated a marks report, checked for duplicate subjects and updated the report after accepting a score from 0 to 100. | [marks_report.py](./arthexa-practice/Day%202/Task7/marks_report.py) |
+| 8. Debugging | Fixed syntax, logic and runtime errors in a marks calculation and documented each fix. | [Corrected buggy.py](./arthexa-practice/Day%202/Task8/buggy.py) · [Debug log](./arthexa-practice/Day%202/Task8/debug-log.md) |
 
-Both solutions are written in Markdown. The dry runs show how the decisions and variable values change step by step.
+## Run the exercises
 
-## Run the Python check
+Use Git and Python 3 in PowerShell. The examples use the Python standard library.
 
-With Git and Python 3 installed, run these commands in PowerShell.
+### 1. Clone the repository and check Python
 
 ```powershell
 git clone https://github.com/Saket1236/arthexa-practice.git
@@ -53,8 +45,34 @@ Set-Location .\arthexa-practice
 python ".\arthexa-practice\Day 1\hello.py"
 ```
 
-The first `arthexa-practice` is the cloned repository. The second is the folder that holds the exercises. If you already have the repository open at its root, run only the last command.
+If you already have PowerShell open at the repository root, run only the Python command. The repeated folder name is intentional. The outer folder contains this README, and the inner one contains the exercises. The last line should read `Calculation test: 30`.
 
-The script uses Python’s standard library. Look for your Python version and the final line `Calculation test: 30`.
+### 2. Try the validated bill splitter
 
-[View the commit history](https://github.com/Saket1236/arthexa-practice/commits/main/) to follow my progress.
+From the repository root, run the following commands.
+
+```powershell
+Set-Location ".\arthexa-practice\Day 2"
+python .\Task5\bill_splitter.py
+```
+
+Enter `1000` for the bill, `10` for the tip percentage and `4` for the number of people. The expected output is
+
+```text
+Total bill including tip: 1100.00
+Amount per person: 275.00
+```
+
+Run it again with `0` people to check the validation message.
+
+### 3. Explore the other scripts
+
+Run each command from the same `Day 2` folder.
+
+| PowerShell command | What to expect |
+| --- | --- |
+| `python .\Task3\bill_splitter.py` | Enter the same three valid inputs to compare the original calculation. |
+| `python .\Task4\models.py` | The ticket summary is followed by a cricket run rate of 9.0 for 180 runs in 20 overs. |
+| `python .\Task6\duplicates.py` | Each method prints `True` and then `False`. The timing results vary by machine. The nested loops may take a few seconds. |
+| `python .\Task7\marks_report.py` | Enter a new subject and a whole-number score to see the revised report. |
+| `python .\Task8\buggy.py` | For marks of 80, 70 and 90, the corrected script prints `Average: 80.0` and `Highest: 90`. |
