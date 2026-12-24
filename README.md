@@ -1,78 +1,116 @@
 # Arthexa Foundation Practice
 
-I’m [Saket Kulthe](./about-me.md). This repository tracks my Arthexa training, from setting up Python and working in PowerShell to writing, testing and debugging small programs.
+I’m [Saket Kulthe](./about-me.md). This repository documents three days of my Arthexa internship training. I started with Python and PowerShell, built small programs, then used APIs, SQL and automated tests to explore how applications work.
 
-[Foundation guide](./Arthexa%20Foundation%20Guide.pdf) · [Exercise folders](./arthexa-practice/) · [Commit history](https://github.com/Saket1236/arthexa-practice/commits/main/)
+[Foundation guide](./Arthexa%20Foundation%20Guide.pdf) · [All exercises](./arthexa-practice/) · [Commit history](https://github.com/Saket1236/arthexa-practice/commits/main/)
 
-## Where to start
+## Quick navigation
 
-For a quick review, compare the [original bill splitter](./arthexa-practice/Day%202/Task3/bill_splitter.py) with the [validated version](./arthexa-practice/Day%202/Task5/bill_splitter.py). Both calculate the same share for valid inputs. Entering zero people shows the difference. The first version tries to divide by zero. The second explains the error and exits before dividing.
-
-For a performance comparison, open [Task 6](./arthexa-practice/Day%202/Task6/). For a record of how I diagnosed and fixed three bugs, read the [Task 8 debug log](./arthexa-practice/Day%202/Task8/debug-log.md).
-
-## Day 1 · Development setup and PowerShell
-
-| Files | What to review |
-| --- | --- |
-| [Setup checks](./arthexa-practice/Day%201/setup-check.txt) and [hello.py](./arthexa-practice/Day%201/hello.py) | Check the development environment, print the Python version and run a simple calculation. |
-| [Commands.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Commands.txt) and [Commands_Prac.txt](./arthexa-practice/Day%201/Shell_Commands_Practice/Commands_Prac.txt) | Review the shell commands and practice examples. |
-| [Execution transcript](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/Steps_Sell_Execution.txt) and [hunt folder](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/) | Follow the commands used to create folders, copy files and list the results. The empty text files are part of the exercise. |
-
-Additional practice notes are in [notes/A.txt](./arthexa-practice/notes/A.txt).
-
-## Day 2 · Computational thinking and Python
-
-| Task | What I practiced | Files |
+| Day | What I practised | Where to start |
 | --- | --- | --- |
-| 1. Decomposition | Broke making a cup of chai into an 18-step algorithm. | [Chai exercise](./arthexa-practice/Day%202/ct-note.md) |
-| 2. Pseudocode | Traced an ATM withdrawal and found the second-largest distinct number in one pass. | [Algorithms and dry runs](./arthexa-practice/Day%202/Algorithms.md) |
-| 3. Functions | Separated tip calculation from the calculation of each person’s share. | [Problem definition](./arthexa-practice/Day%202/Task3/problem-definition.md) · [bill_splitter.py](./arthexa-practice/Day%202/Task3/bill_splitter.py) |
-| 4. Abstraction | Selected the details needed for a route diagram, a train ticket summary and a cricket run rate. | [Route diagram](./arthexa-practice/Day%202/Task4/Daily%20travel%20route.png) · [models.py](./arthexa-practice/Day%202/Task4/models.py) |
-| 5. Input validation | Checked for a positive finite bill, a tip from 0 to 100% and a whole number of people greater than zero. | [bill_splitter.py](./arthexa-practice/Day%202/Task5/bill_splitter.py) · [Error cases](./arthexa-practice/Day%202/Task5/error-table.md) |
-| 6. Algorithm efficiency | Compared nested loops with a set for detecting duplicates. Timed both methods on 5,000, 10,000 and 20,000 distinct integers. | [duplicates.py](./arthexa-practice/Day%202/Task6/duplicates.py) · [Evaluation notes](./arthexa-practice/Day%202/Task6/evaluation-notes.md) |
-| 7. Dictionaries | Generated a marks report, checked for duplicate subjects and updated the report after accepting a score from 0 to 100. | [marks_report.py](./arthexa-practice/Day%202/Task7/marks_report.py) |
-| 8. Debugging | Fixed syntax, logic and runtime errors in a marks calculation and documented each fix. | [Corrected buggy.py](./arthexa-practice/Day%202/Task8/buggy.py) · [Debug log](./arthexa-practice/Day%202/Task8/debug-log.md) |
+| [Day 1](#day-1) | Development setup and terminal commands | [PowerShell transcript](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/Steps_Sell_Execution.txt) |
+| [Day 2](#day-2) | Problem solving, Python and debugging | [Algorithm timings](./arthexa-practice/Day%202/Task6/evaluation-notes.md) · [Debug log](./arthexa-practice/Day%202/Task8/debug-log.md) |
+| [Day 3](#day-3) | APIs, SQLite, testing and system design | [API output](./arthexa-practice/Day%203/Task1/Output.txt) · [SQL queries](./arthexa-practice/Day%203/Task2/queries.sql) · [TripSutra design](./arthexa-practice/Day%203/Task4/system-design.md) |
 
-## Run the exercises
+**For a quick code review**, follow one program across two days. I wrote the [first bill splitter](./arthexa-practice/Day%202/Task3/bill_splitter.py), added [input validation](./arthexa-practice/Day%202/Task5/bill_splitter.py), then wrote [eight automated tests](./arthexa-practice/Day%203/Task3/test_bill_splitter.py). Try a bill of ₹1,200 with a 10% tip and four people. Each person owes ₹330. Now try zero people to see why the validation matters.
 
-Use Git and Python 3 in PowerShell. The examples use the Python standard library.
+## Day 1
 
-### 1. Clone the repository and check Python
+### Development setup and PowerShell
 
-```powershell
-git clone https://github.com/Saket1236/arthexa-practice.git
-Set-Location .\arthexa-practice
-python ".\arthexa-practice\Day 1\hello.py"
-```
+[Open Day 1](./arthexa-practice/Day%201/)
 
-If you already have PowerShell open at the repository root, run only the Python command. The repeated folder name is intentional. The outer folder contains this README, and the inner one contains the exercises. The last line should read `Calculation test: 30`.
+I checked which Python version was running and practised moving between folders in PowerShell. I learned how the current folder affects file paths and why paths containing spaces need quotes.
 
-### 2. Try the validated bill splitter
+| Exercise | What I did | Files |
+| --- | --- | --- |
+| Environment setup | Checked my tools and ran a Python script that prints the interpreter version and a calculation. | [Setup checks](./arthexa-practice/Day%201/setup-check.txt) · [hello.py](./arthexa-practice/Day%201/hello.py) |
+| Shell commands | Practised creating folders, copying files and listing their contents. | [Command reference](./arthexa-practice/Day%201/Shell_Commands_Practice/Commands.txt) · [Practice examples](./arthexa-practice/Day%201/Shell_Commands_Practice/Commands_Prac.txt) |
+| File hunt | Recorded the commands so a reviewer can compare the steps with the resulting folders. | [Execution transcript](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/Steps_Sell_Execution.txt) · [Hunt folder](./arthexa-practice/Day%201/Shell_Commands_Practice/Practice%20of%20commands/hunt/) |
 
-From the repository root, run the following commands.
+## Day 2
 
-```powershell
-Set-Location ".\arthexa-practice\Day 2"
-python .\Task5\bill_splitter.py
-```
+### Computational thinking and Python
 
-Enter `1000` for the bill, `10` for the tip percentage and `4` for the number of people. The expected output is
+[Open Day 2](./arthexa-practice/Day%202/)
 
-```text
-Total bill including tip: 1100.00
-Amount per person: 275.00
-```
+I practised tracing an algorithm by hand before writing Python. Testing the same problem with different inputs helped me spot mistakes that produced a plausible answer without crashing.
 
-Run it again with `0` people to check the validation message.
+| Task | What I did and learned | Files |
+| --- | --- | --- |
+| 1. Decomposition | Broke making chai into smaller tasks, identified repeated steps and wrote an ordered recipe. | [Chai exercise](./arthexa-practice/Day%202/ct-note.md) |
+| 2. Algorithms | Traced an ATM withdrawal and tracked the two largest distinct numbers as I read a list. | [Pseudocode and dry runs](./arthexa-practice/Day%202/Algorithms.md) |
+| 3. Functions | Split the canteen bill calculation into two functions so I could check the tip and each person’s share separately. | [Problem definition](./arthexa-practice/Day%202/Task3/problem-definition.md) · [First version](./arthexa-practice/Day%202/Task3/bill_splitter.py) |
+| 4. Abstraction | Selected the fields needed for a train ticket and a cricket innings. I applied the same idea to a route map. | [Python models](./arthexa-practice/Day%202/Task4/models.py) · [Route map](./arthexa-practice/Day%202/Task4/Daily%20travel%20route.png) |
+| 5. Error handling | Checked for invalid amounts, tips and group sizes before calculating a share. | [Updated version](./arthexa-practice/Day%202/Task5/bill_splitter.py) · [Error cases](./arthexa-practice/Day%202/Task5/error-table.md) |
+| 6. Efficiency | Timed two ways to find duplicates. A set uses extra memory to avoid repeated comparisons. | [Python benchmark](./arthexa-practice/Day%202/Task6/duplicates.py) · [Recorded timings](./arthexa-practice/Day%202/Task6/evaluation-notes.md) |
+| 7. Dictionaries | Used subject names as keys to calculate grades, find the average and identify the highest score. | [Marks report](./arthexa-practice/Day%202/Task7/marks_report.py) |
+| 8. Debugging | Fixed three bugs. Changing `total = m` to `total += m` corrected the average from 30 to 80. | [Fixed script](./arthexa-practice/Day%202/Task8/buggy.py) · [Debug log](./arthexa-practice/Day%202/Task8/debug-log.md) |
 
-### 3. Explore the other scripts
+**What the timing experiment showed.** On my run with 20,000 distinct integers, nested loops took 8.75 seconds and the set took 0.0023 seconds. Timings vary by machine.
 
-Run each command from the same `Day 2` folder.
+<details>
+<summary>View my daily travel route diagram</summary>
 
-| PowerShell command | What to expect |
+I kept the stops and their connections so the route is easy to follow without exact distances.
+
+[![Daily travel route showing the sequence of stops](./arthexa-practice/Day%202/Task4/Daily%20travel%20route.png)](./arthexa-practice/Day%202/Task4/Daily%20travel%20route.png)
+
+</details>
+
+## Day 3
+
+### APIs, databases, testing and system design
+
+[Open Day 3](./arthexa-practice/Day%203/)
+
+#### 1. HTTP requests and JSON
+
+I used Postman and Python to compare a successful GitHub profile request with a missing user. The [saved output](./arthexa-practice/Day%203/Task1/Output.txt) shows that the script handled the 404 and continued to the Dog CEO API. I learned how to separate an HTTP error from a successful response before reading the JSON fields.
+
+[API script](./arthexa-practice/Day%203/Task1/api_demo.py) · [API notes](./arthexa-practice/Day%203/Task1/api-notes.md) · [Original screenshots](./arthexa-practice/Day%203/Task1/postman%20ss/)
+
+| GitHub profile found · HTTP 200 | User not found · HTTP 404 |
 | --- | --- |
-| `python .\Task3\bill_splitter.py` | Enter the same three valid inputs to compare the original calculation. |
-| `python .\Task4\models.py` | The ticket summary is followed by a cricket run rate of 9.0 for 180 runs in 20 overs. |
-| `python .\Task6\duplicates.py` | Each method prints `True` and then `False`. The timing results vary by machine. The nested loops may take a few seconds. |
-| `python .\Task7\marks_report.py` | Enter a new subject and a whole-number score to see the revised report. |
-| `python .\Task8\buggy.py` | For marks of 80, 70 and 90, the corrected script prints `Average: 80.0` and `Highest: 90`. |
+| [![Postman response for the octocat profile](./arthexa-practice/Day%203/Task1/postman%20ss/200.png)](./arthexa-practice/Day%203/Task1/postman%20ss/200.png) | [![Postman response for a missing GitHub user](./arthexa-practice/Day%203/Task1/postman%20ss/404.png)](./arthexa-practice/Day%203/Task1/postman%20ss/404.png) |
+
+#### 2. SQLite library database
+
+I linked books and members through a loans table. My five queries filter by author, count titles per author, find books published before 2000, sort by year and show who borrowed each book. The final query taught me how a JOIN turns stored IDs into readable names and titles.
+
+[Database setup](./arthexa-practice/Day%203/Task2/library.py) · [Five SQL queries](./arthexa-practice/Day%203/Task2/queries.sql) · [SQLite database](./arthexa-practice/Day%203/Task2/library.db)
+
+#### 3. Automated testing and code review
+
+I wrote eight pytest cases for the validated Day 2 bill splitter. Four check the calculations. The other four simulate invalid input and check the messages printed by the program. I learned how to test an interactive script without typing every input by hand.
+
+[Test suite](./arthexa-practice/Day%203/Task3/test_bill_splitter.py) · [Review checklist and comments](./arthexa-practice/Day%203/Task3/code-review.md)
+
+#### 4. TripSutra system design
+
+I traced a location request from the Flutter app through the Node.js backend to PostgreSQL. I documented where images and records live, then considered how caching and load balancing could help if traffic grew tenfold.
+
+[Design notes and scaling proposal](./arthexa-practice/Day%203/Task4/system-design.md) · [Full-size diagram](./arthexa-practice/Day%203/Task4/TripSutra%20System%20Architecture.png)
+
+[![TripSutra system architecture and data flow](./arthexa-practice/Day%203/Task4/TripSutra%20System%20Architecture.png)](./arthexa-practice/Day%203/Task4/TripSutra%20System%20Architecture.png)
+
+## Run selected exercises
+
+Start PowerShell in the repository root beside this README. The inner `arthexa-practice` folder contains the exercises. These commands use the Windows Python launcher. The API demo needs internet access.
+
+```powershell
+py ".\arthexa-practice\Day 1\hello.py"
+py ".\arthexa-practice\Day 2\Task5\bill_splitter.py"
+py ".\arthexa-practice\Day 3\Task1\api_demo.py"
+
+# Run from Task2 so Python can find queries.sql.
+Push-Location ".\arthexa-practice\Day 3\Task2"
+py library.py
+Pop-Location
+
+# Install pytest once, then run the eight tests.
+py -m pip install pytest
+py -m pytest ".\arthexa-practice\Day 3\Task3\test_bill_splitter.py" -v
+```
+
+[Back to quick navigation](#quick-navigation)
